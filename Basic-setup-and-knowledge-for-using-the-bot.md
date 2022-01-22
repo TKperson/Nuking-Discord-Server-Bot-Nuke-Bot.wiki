@@ -1,4 +1,4 @@
-## Requirements to run the bot using source code
+# Requirements to run the bot using source code
 * Python version >= 3.8.0
 * Python-pip versoin >= 21.3.0
 * And a few python external modules: (use the latest version)
@@ -11,13 +11,13 @@
 
 Note you can use `python3 -m pip install requirements.txt`. The requirements.txt file is right under the main branch.
 
-## Start setting up
+# Start setting up
 To setup the most basic (without any configuration) you will need a discord user ID and a discord bot token.
 Basic setup will guide you to a point where the bot will start responding to the privileged users' commands in discord chat.
 
 Without any configuration you won't be able to use commands such as `kaboom` and webhook spam, but you still can use the nuke command. You can configure the configuration any time after you finished the basic setup.
 
-### Build/run the bot
+## Build/run the bot
 If you are using the .exe version for windows users you can double click on the .exe file to run, and now skip to [Entering authentication](#entering-authentication) to continue the setup process.
 
 1. `git clone --depth 1 https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot.git`
@@ -25,7 +25,7 @@ If you are using the .exe version for windows users you can double click on the 
 3. `python3 -m pip install -r requirements.txt`
 4. `python3 c-realV2.py`
 
-#### Entering authentication
+### Entering authentication
 ![Enter token. >>>](https://i.ibb.co/vs3wKQr/Screenshot-2022-01-22-135629.png)
 * If you have successfully booted up for the first time the bot you will greet you with "Enter token. >>>". In here, you will have to enter a discord bot token. If you don't have a bot token or you don't know what a bot token is read this.
 
@@ -46,10 +46,10 @@ All you have to do is to invite the bot into your testing server to try out the 
 
 * Upon inviting the bot to your testing server, you can try the `.help` command in the server to see all the available commands
 
-### Bot access permissions
+## Bot access permissions
 Discord user IDs are needed for the bot to identify the owner(s) of the bot, so the bot knows whether if a discord user has the access to use the bot commands. Privileged users can give privileges to anyone to use the bot during runtime by using `.config permissions add <user ID>` or give everyone access: `.gap` (**G**ive **a**ll **p**ermissions to everyone)
 
-#### check and add permissions
+### check and add permissions
 There are 2 ways that you can check for permissions.
 1. Use `.config permissions list`
 2. Open the configuration file (usually the configuration file is called "default.json")
@@ -73,3 +73,20 @@ Example:
     // ...
 }
 ```
+
+## Bot token
+* Bot tokens are used for any program that uses discord API to connect to a bot account in discord that can later be invite to server through a link.
+### How to get the bot token?
+1. Go to [discord dev portal](https://canary.discord.com/developers)
+2. Create an account or login
+3. Create an new application (use the "New Application" button at the top left
+4. Give the application a name and hit create
+5. In the menu (should be in the left side of your screen), select the "Bot" tab.
+6. Click on the "Add Bot" button
+7. Click on the "Yes, do it!" button
+  * If you get an error saying "Too many users have this username, please try another." follow the steps below
+  * In the menu, click on "General information" and then give the bot another name that's less common.
+8. Enable the privileged intents like shown below:
+![](https://i.postimg.cc/k4xwDgKy/Screenshot-2022-01-22-151225.png)
+9. Copy the bot token at the top of the bot tab
+10. Start using it :) when it's asked.
