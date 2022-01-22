@@ -34,7 +34,7 @@ Note: support for selfbot token is deprecated. We no longer supports selfbot in 
 **Important: You need to enable bot privileged intents in your bot's application**
 
 ![Enter ID. >>>](https://i.postimg.cc/gkcdbZHK/Screenshot-2022-01-22-141405.png)
-* After entering the token, you need to enter your a discord user ID that will be used to command the bot. (How to get discord user ID)
+* After entering the token, you need to enter your a discord user ID that will be used to command the bot. ([How to get discord user ID](#how-to-get-user-id))
 
 * And now you finished the basic setup. You will see something like this: 
 
