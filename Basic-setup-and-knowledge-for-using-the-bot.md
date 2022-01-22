@@ -27,7 +27,7 @@ If you are using the .exe version for windows users you can double click on the 
 
 ### Entering authentication
 ![Enter token. >>>](https://i.ibb.co/vs3wKQr/Screenshot-2022-01-22-135629.png)
-* If you have successfully booted up for the first time the bot you will greet you with "Enter token. >>>". In here, you will have to enter a discord bot token. If you don't have a bot token or you don't know what a bot token is read this.
+* If you have successfully booted up for the first time the bot you will greet you with "Enter token. >>>". In here, you will have to enter a discord bot token. If you don't have a bot token or you don't know what a bot token is [read this](#bot-token).
 
 Note: support for selfbot token is deprecated. We no longer supports selfbot in this code; however the selfbot features are not removed, but it will have bugs or not usable at all.
 
@@ -90,3 +90,12 @@ Example:
 ![](https://i.postimg.cc/k4xwDgKy/Screenshot-2022-01-22-151225.png)
 9. Copy the bot token at the top of the bot tab
 10. Start using it :) when it's asked.
+
+## How to get user ID
+1. Log into your discord
+2. go to user settings
+3. scroll to "Advance" (this should under the app setting category)
+4. Enable developer mode
+5. Close user settings
+6. right click on the user's profile picture to get that user's ID (you can click on your own profile picture too)
+7. In the dropdown menu, you will see "Copy ID"; click that and the ID should be copied to your clipboard. You can use paste (ctrl-v or cmd-v) your ID anywhere that needed it.
