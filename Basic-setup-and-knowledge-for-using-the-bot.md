@@ -18,6 +18,8 @@ Basic setup will guide you to a point where the bot will start responding to the
 
 Without any configuration you won't be able to use commands such as `kaboom` and webhook spam, but you still can use the nuke command. You can configure the configuration any time after you finished the basic setup.
 
+If you are a windows user, you can download the precompiled (.exe) version [here](https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot/releases/tag/2.4.0).
+
 ## Build/run the bot
 If you are using the .exe version for windows users you can double click on the .exe file to run, and now skip to [Entering authentication](#entering-authentication) to continue the setup process.
 
