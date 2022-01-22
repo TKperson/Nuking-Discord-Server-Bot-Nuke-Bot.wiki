@@ -1,6 +1,7 @@
 # Requirements to run the bot using source code
 * Python version >= 3.8.0
 * Python-pip versoin >= 21.3.0
+* [optional] git; use the latest version
 * And a few python external modules: (use the latest version)
   * discord (might change this in the feature since this is maintainer no longer maintains this package) 
   * packaging
