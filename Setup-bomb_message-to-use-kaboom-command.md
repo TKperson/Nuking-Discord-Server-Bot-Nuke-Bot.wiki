@@ -69,7 +69,7 @@ There are 2 types of random wordlist that you can use
 2. `an` - (alphanumeric)[https://en.wikipedia.org/wiki/Alphanumericals]
     * Example: `.kaboom 100 an` 
 
-Having 2 different random wordlists have been confusing, so in the future these `an` and `b64` is going to get replaced with `b64` and `b64` will get renamed to `random`.
+Having 2 different random wordlists have been confusing, so in the future these `an` and `b64` wordlists are going to get replaced with `b64` and `b64` will be renamed to `random`.
 
  
 
