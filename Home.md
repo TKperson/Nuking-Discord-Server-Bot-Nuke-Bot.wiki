@@ -2,6 +2,7 @@ C-real Wiki
 
 ## Table of contents
 * [Basic setup for the bot](https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot/wiki/Basic-setup-and-knowledge-for-using-the-bot)
+* [Setup bomb_message to use kaboom command](https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot/wiki/Setup-bomb_message-to-use-kaboom-command)
 
 ## FAQ
 * Do I need admin permission in the server that I want to nuke to use the bot?
