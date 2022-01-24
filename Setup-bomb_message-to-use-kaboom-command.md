@@ -64,9 +64,9 @@ Example: `.channelbomb 100 fixed`
 Example: `.rolebomb 100 fixed`
 
 There are 2 types of random wordlist that you can use
-1. `b64` - (base64)[https://en.wikipedia.org/wiki/Base64]
+1. `b64` - [base64](https://en.wikipedia.org/wiki/Base64)
     * Example: `.kaboom 100 b64`
-2. `an` - (alphanumeric)[https://en.wikipedia.org/wiki/Alphanumericals]
+2. `an` - [alphanumeric](https://en.wikipedia.org/wiki/Alphanumericals)
     * Example: `.kaboom 100 an` 
 
 Having 2 different random wordlists have been confusing, so in the future these `an` and `b64` wordlists are going to get replaced with `b64` and `b64` will be renamed to `random`.
