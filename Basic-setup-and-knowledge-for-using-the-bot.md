@@ -3,7 +3,7 @@
 * Python-pip versoin >= 21.3.0
 * [optional] git; use the latest version
 * And a few python external modules: (use the latest version)
-  * discord (might change this in the feature because the maintainer orphaned this module) 
+  * discord (might use another discord python API module because the maintainer orphaned this module) 
   * packaging
   * requests
   * colorama
