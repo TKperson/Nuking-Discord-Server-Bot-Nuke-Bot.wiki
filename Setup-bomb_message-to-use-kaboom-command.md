@@ -6,7 +6,7 @@ Kaboom command is a combination of 3 commands:
 
 To use any of the bomb commands you need to configure the "bomb_message" feature.
 
-There are 2 ways you can do configure "bomb_message" feature.
+There are 2 ways that you can configure the "bomb_message" feature.
 1. Directly edit "bomb_message" in your configuration file (usually it's called default.json)
 2. Use `.config bomb_messages <wordlist> <operation> <data>`
 
