@@ -18,7 +18,7 @@ Basic setup will guide you to a point where the bot will start responding to the
 
 Without any configuration you won't be able to use commands such as `kaboom` and webhook spam, but you still can use the nuke command. You can configure the configuration any time after you finished the basic setup.
 
-If you are a windows user, you can download the precompiled (.exe) version [here](https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot/releases/tag/2.4.0).
+If you are a windows user, you can download the precompiled (.exe) version [here](https://github.com/TKperson/Nuking-Discord-Server-Bot-Nuke-Bot/releases/tag/2.4.1).
 
 ## Build/run the bot
 If you are using the .exe version for windows users you can double click on the .exe file to run, and now skip to [Entering authentication](#entering-authentication) to continue the setup process.
@@ -90,7 +90,7 @@ Example:
   * If you get an error saying "Too many users have this username, please try another." follow the steps below
   * In the menu, click on "General information" and then give the bot another name that's less common.
 8. Enable the privileged intents like shown below:
-![](https://i.postimg.cc/k4xwDgKy/Screenshot-2022-01-22-151225.png)
+![image](https://user-images.githubusercontent.com/50115012/210276660-9d5e7e7f-123c-48fd-9221-2f985ed62fe1.png)
 9. Copy the bot token at the top of the bot tab
 10. Start using it :) when it's asked.
 
